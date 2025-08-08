@@ -1,33 +1,19 @@
 ﻿//See https://aka.ms/new-console-template for more information
+using Cohort_3CSharp;
+
 Console.WriteLine("Hello World");
+//Operators.MyMethod1();
+//Operators.MyMethod2();
+//Operators.MyMethod3();
 
+int v = 67;
+int x = 23;
 
-//int(integer),string,bool(boolean),float,double,decimal, long,byte, char
-var v = true;
-var data = "Bucket678899?////";
+//var result = x *= 3;
+//Console.WriteLine(result);
 
+//var data = v <= x; 
+//Console.WriteLine(data);
 
-int x;
-x = 90;
-
-Console.WriteLine(v);
-
-
-
-
-//implicit and explicit conversion
-
-int y = 789;
-double value = (double)y;
+var value = x < 45 && v == 67;
 Console.WriteLine(value);
-
-double p = 5678;
-int z = (int)p;
-Console.WriteLine(z);
-
-
-Console.ReadKey();
-
-
-
-
