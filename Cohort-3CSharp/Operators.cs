@@ -4,40 +4,21 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Cohort_3CSharp
+namespace Cohort_3CSharp //project name
 {
-    //arithmetic operators +,-,*,/,%,++,__
-    //assignment operators =,+=,-=,*=,/=,%=,!=
-    //comparison operators ==, !=, >, <,>=, <=
-    //logical operators &&,||,!
-    public class Operators
+    public class Operators //class name
     {
-        //method
-        static int value = 45;
-        static int value2 = 50;
-        public static void MyMethod1()
+        static int x = 34; //single variable 
+        static int[] values = { 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 9, }; //array
+        public static void MyMethod() //method
         {
-            int v = 90;
-            int x = 34;
-            var data = v - x;
-            Console.WriteLine(data);
+           // Console.WriteLine(x);
+            foreach(var value in values)
+            {
+                Console.WriteLine(value);
 
+            }
         }
-        
-        public static void MyMethod2() 
-        
-        {
-            var result = value + value2;
-            Console.WriteLine(result);
-        }
-        
-        public static void MyMethod3()
-        {
-            var result = value2 * value;
-            Console.WriteLine(result);
-
-        }
-
     }
    
 }
