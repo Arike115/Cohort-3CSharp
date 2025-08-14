@@ -2,9 +2,13 @@
 using Cohort_3CSharp;
 
 
-//Operators.MyMethod();
-//Modifiers.Class1(102,"hello",67.9);
-//var result  = Modifiers.Class4(45, 67);
-//Modifiers.Class3(result);
-var value = Operators.VatCalculator(1500);
-Console.WriteLine(value);
+StaticProgram.Id = 345;
+StaticProgram.Method2();
+
+Nonstaticprogram.schoolId = 890;
+
+
+//class           //object or instance of a class       constructor
+Nonstaticprogram        word =                      new Nonstaticprogram(); //instantiation
+word.Name = "hello";
+word.Method2();
