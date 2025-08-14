@@ -19,6 +19,12 @@ namespace Cohort_3CSharp //project name
 
             }
         }
+
+        public static double VatCalculator(double amount)
+        {
+            var result = 7.5 / 100 * amount;
+            return result;
+        }
     }
    
 }
