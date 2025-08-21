@@ -2,8 +2,9 @@
 using Cohort_3CSharp;
 
 
-StaticProgram.Id = 345;
-StaticProgram.Method2();
-Car.ProductName = "Audi";
-Car.Tyre();
-AutoMobile.ProductName = "corolla";
+//Car.ProductName = "Audi";
+//Car.Tyre();
+//AutoMobile.ProductName = "corolla";
+Car car = new Car();
+car.MyMethod1();
+Console.WriteLine(Gender.);
