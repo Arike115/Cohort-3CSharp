@@ -7,36 +7,37 @@ using System.Threading.Tasks;
 namespace Cohort_3CSharp
 {
     //derived class
-    public class Car : Bus,IAutomobile
+    public class Car 
     {
-        public string Name { get => throw new NotImplementedException(); set => throw new NotImplementedException(); }
-
-        public static void Booth()
+        public int Carid;
+        public string Carname;
+        public string Caryear; //fields
+        public DateTime CarDate;
+        
+        //constructor
+        public Car(int id , string name, string year, DateTime date)
         {
-            Console.WriteLine();
+            Carid = id;
+            Carname = name;
+            Caryear = year;
+            CarDate = date;
+            
+        }
+        public void MyMethod()
+        {
+            Console.WriteLine("My name"+ Carname);
         }
 
-        public  void MyMethod1()
-        {
-            Console.WriteLine("hello world");
-        }
 
-      
+        public static void BreakPart()
+        {
+
+        }
+        public static void BreakPart(int y, string x)
+        {
+
+        }
     }
 
-    public class Bus : Truck
-    {
-        public static void Chair()
-        {
-
-        }
-    }
-
-    public class Truck
-    {
-        public static void Wheel()
-        {
-
-        }
-    }
+   
 }
