@@ -6,27 +6,15 @@ using System.Threading.Tasks;
 
 namespace Cohort_3CSharp
 {
-    //Generics
-    public class Calculator<T> //class
+    public delegate void HelloFunction(string message);
+    //delegate
+    //delegate is a function pointer 
+    //delegate is a function type pointer
+    public class Calculator//class
     {
-        public T Name { get; set; }
-
-        public static bool AreEqual(T value1, T value2) //method
+      public static void Hello (string message)
         {
-            return value1.Equals(value2);
-        }
-
-        public static void Addition(int value1, string value2) //method
-        {
-        }
-        public static bool Subtraction(string value1, T value2, int value3) //method
-        {
-            return value1.Equals(value2);
-        }
-
-        public void MyMethod()
-        {
-
+            Console.WriteLine(message);
         }
     }
 

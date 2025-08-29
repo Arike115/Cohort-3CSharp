@@ -1,17 +1,19 @@
 ﻿//See https://aka.ms/new-console-template for more information
 using Cohort_3CSharp;
+using System.Linq.Expressions;
 
-Console.WriteLine("hello world");
+List<Employee> employees = new List<Employee>();
+employees.Add(new Employee() { Id = 101, Name = "Ben", Experrience = 4, Salary = 300000 });
+employees.Add(new Employee() { Id = 102, Name = "Augustine", Experrience = 5, Salary = 900000 });
+employees.Add(new Employee() { Id = 103, Name = "Grace", Experrience = 3, Salary = 240000 });
+employees.Add(new Employee() { Id = 104, Name = "Joy", Experrience = 6, Salary = 10000000 }); 
+employees.Add(new Employee() { Id = 105, Name = "Leonard", Experrience = 6, Salary = 850000 });
+employees.Add(new Employee() { Id = 106, Name = "Tom", Experrience = 7, Salary = 15000000 });
 
 
-var equal = Calculator<string>.AreEqual("67","567.97");
-var result = Calculator<int>.AreEqual(67, 56);
+Employee.PromoteEmployee(employees,p => p.Experrience >= 5);
 
-if (equal)
-{
-    Console.WriteLine("the values are equal");
-}
-else
-{
-    Console.WriteLine("the values are not equal");
-}
+//=> LambdaExpression
+
+
+
