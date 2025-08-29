@@ -6,23 +6,24 @@ using System.Threading.Tasks;
 
 namespace Cohort_3CSharp
 {
-    public delegate bool ispromotable(Employee empl);
-    public class Employee
+    //derived class
+    public class Employee :Employer
     {
-        public int Id { get; set; }
-        public string Name { get; set; }
-        public double Salary { get; set; }
-        public int Experrience { get; set; }
-
-        public static void PromoteEmployee(List<Employee> Emplist,ispromotable iseligible)
+        public override void UserDetails()
         {
-            foreach (var emp in Emplist)
-            {
-               if(iseligible(emp))
-                {
-                    Console.WriteLine(emp.Name + " is promoted");
-                }
-            }
+            Console.WriteLine("the method get employee details");        
+        }
+    }
+    public class Employer //base class
+    {
+        public virtual void UserDetails()
+        {
+            Console.WriteLine("the method get employer details");
+        }
+
+        public static void UserList()
+        {
+            Console.WriteLine("the method get employer List");
         }
     }
 }

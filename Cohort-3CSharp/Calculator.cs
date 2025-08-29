@@ -6,17 +6,23 @@ using System.Threading.Tasks;
 
 namespace Cohort_3CSharp
 {
-    public delegate void HelloFunction(string message);
-    //delegate
-    //delegate is a function pointer 
-    //delegate is a function type pointer
+   //method overloading 
+   //method overidding 
     public class Calculator//class
     {
-      public static void Hello (string message)
+      
+        public static void MyMethod(string ars, int t)
         {
-            Console.WriteLine(message);
+
+        }
+
+        public static void MyMethod(string ars) 
+        { 
+
         }
     }
+
+    
 
   
 
