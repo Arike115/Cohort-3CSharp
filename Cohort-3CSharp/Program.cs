@@ -1,21 +1,30 @@
 ﻿//See https://aka.ms/new-console-template for more information
+
+
+//Console.WriteLine("data");
+//exception handling
+//try
+//catch
+//finally
+//throw
 using Cohort_3CSharp;
-using System.Linq.Expressions;
 
-//Console.Write(3452);
-//=> LambdaExpression
-//
-//Employee.UserDetails();
-int p = 789;
+//int x = 6;
+//try
+//{
+//    int[] values = { 7, 8, 6, 2 };
+//    Console.WriteLine(values[7]);
+//}
+//catch(ArithmeticException ex)
+//{
+//    Console.WriteLine("values are not up to the index you are inputting");
+//}
+//finally
+//{
+//    Console.WriteLine(x);
+//}
+Information.ConfirmAge(20);
 
-//Console.WriteLine("please input your phonenumber");
-//var phonedigit = Console.ReadLine();
-//var result = phonedigit.MaskedPhonenumberDigit();
-//Console.WriteLine(result);
-Employee.MyMethod("hello");
-string word = "welcome to Nigeria";
-var data = word.ToUpperstring();
-Console.WriteLine(data);
 
 
 
