@@ -7,23 +7,12 @@ using System.Threading.Tasks;
 namespace Cohort_3CSharp
 {
     //derived class
-    public class Employee :Employer
+    public class Employee 
     {
-        public override void UserDetails()
+       public static string MyMethod(string value)
         {
-            Console.WriteLine("the method get employee details");        
-        }
-    }
-    public class Employer //base class
-    {
-        public virtual void UserDetails()
-        {
-            Console.WriteLine("the method get employer details");
+            return value;
         }
 
-        public static void UserList()
-        {
-            Console.WriteLine("the method get employer List");
-        }
     }
 }
