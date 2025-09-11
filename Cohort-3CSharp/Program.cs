@@ -1,31 +1,33 @@
 ﻿//See https://aka.ms/new-console-template for more information
 
+//icollection
+//ilist
+//list
 
-//Console.WriteLine("data");
-//exception handling
-//try
-//catch
-//finally
-//throw
-using Cohort_3CSharp;
+using System.Collections;
+using System.Collections.Generic;
 
-//int x = 6;
-//try
-//{
-//    int[] values = { 7, 8, 6, 2 };
-//    Console.WriteLine(values[7]);
-//}
-//catch(ArithmeticException ex)
-//{
-//    Console.WriteLine("values are not up to the index you are inputting");
-//}
-//finally
-//{
-//    Console.WriteLine(x);
-//}
-Information.ConfirmAge(20);
+List<string> WordList =  new List<string>();
+WordList.Add("Cup");
+WordList.Add("Jotter");
+WordList.Add("Bag");
+WordList.Add("KeyHolder");
+WordList.Add("Mirror");
+
+static void CollectionMethod(ICollection model)
+{
+}
+static void IListMethod(IList model)
+{
+}
+static void ListMethod(List<string> model)
+{
+
+}
+static void IenumerableMethod(IEnumerable model)
+{
+
+}
 
 
 
-
- 
