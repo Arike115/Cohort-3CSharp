@@ -1,62 +1,41 @@
-﻿//See https://aka.ms/new-console-template for more information
+﻿
+////linq methods
+////filtering
+////projecting
+////ordering 
+////joning
+////grouping
+////set operators
+////element operators
+////aggregate operators
+////quantifiers
+////conversion method
 
-//icollection
-//ilist
-//list
 
+//using Cohort_3CSharp;
+
+//IList<string> wordlist = new List<string>()
+//{
+//    "C# Course",
+//    "c++ Tutorial",
+//    "Java Course",
+//    "Python Course",
+//    "Swift Course",
+//    "Flutter Tutorial",
+//    "Kotlin Tutorial"
+//};
+
+////query of ling
+//var result = from s in wordlist
+//             where s.Contains("Tutorial")
+//             select s;
+
+//foreach(var word in result)
+//    Console.WriteLine(word);
+
+//Filtering filtering = new Filtering();
+//filtering.WhereValue();
 using Cohort_3CSharp;
-using System.Collections;
-using System.Collections.Generic;
 
-//Queue
-//FIFO style(first in first out)
-Queue<int> DataId = new Queue<int>();
-DataId.Enqueue(102);
-DataId.Enqueue(103);
-DataId.Enqueue(104);
-DataId.Enqueue(105);
-DataId.Enqueue(106);
-DataId.Enqueue(107);
-DataId.Enqueue(108);
-DataId.Enqueue(109);
+projection.SelectValue();
 
-//foreach (var item in DataId)
-//{
-//    Console.WriteLine(item);
-//}
-
-//Console.WriteLine("Total Data  :{0}", DataId.Count());
-
-////while(DataId.Count() > 0)
-////    Console.WriteLine(DataId.Dequeue());
-
-//if(DataId.Count() > 0 )
-//{
-//    Console.WriteLine(DataId.Dequeue());
-//}
-
-//Console.WriteLine("Total Data  :{0}", DataId.Count());
-
-
-Stack<string> values = new Stack<string>();
-values.Push("Corrolla");
-values.Push("Mercedes");
-values.Push("Audi");
-values.Push("VolksWagan");
-values.Push("Toyota");
-values.Push("Camry");
-
-////foreach(var item in values)
-////    Console.WriteLine(item);
-//Console.WriteLine("Total Data  :{0}", values.Count());
-
-//if (DataId.Count() > 0)
-//{
-//    Console.WriteLine(values.Peek());
-//}
-
-//Console.WriteLine("Total Data  :{0}", values.Count());
-
-
-
-DictionaryClass.MyMethod();
