@@ -37,5 +37,5 @@
 //filtering.WhereValue();
 using Cohort_3CSharp;
 
-projection.SelectValue();
+AggregateOperatorsClass.AggMethod();
 

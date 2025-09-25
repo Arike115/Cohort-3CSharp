@@ -6,24 +6,37 @@ using System.Threading.Tasks;
 
 namespace Cohort_3CSharp
 {
-    public class projection
+    public class SetOperatorClass
     {
-       public static void SelectValue()
+       public static void SelectSetOperators()
         {
-            //query syntax 
-            var data = (from emp in Users.GetUser()
-                        select emp.FirstName).ToList();
-            
-            //method syntax
-            var data2 = Users.GetUser().ToList();
-            var values = data2.OrderBy(x => x.Salary).ThenBy(x => x.FirstName);
-            foreach (var value in values)
-            {
-                Console.WriteLine(value.FirstName +"    " + value.LastNamne + "   " +value.Salary);
-            }
+            int[] Element1 = { 1, 3, 4, 2, 2, 6, 6, 5, 7, 8, 1, 1 ,20};
+            int[] Elemenet2 = { 0, 0, 10, 11, 12, 6, 5, 15, 20, 20 };
+
+            var distinct = Element1.Distinct();
+            Console.WriteLine("Distinct " + string.Join(",",distinct));
+
+            var union = Element1.Union(Elemenet2);
+            Console.WriteLine("Union " + string.Join(",", union));
+
+            var intersect = Element1.Intersect(Elemenet2);
+            Console.WriteLine("intersect " + string.Join(",", intersect));
+
+            var except = Element1.Except(Elemenet2);
+            Console.WriteLine("except " + string.Join(",", except));
+
+            var concat = Element1.Concat(Elemenet2);
+            Console.WriteLine("concat " + string.Join(",", concat));
+
+            var sequence = Element1.SequenceEqual(Elemenet2);
+            Console.WriteLine("sequence " + string.Join(",", sequence));
 
         }
     }
+
+
+
+
 
     public class Users
     {
